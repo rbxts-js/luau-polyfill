@@ -1,5 +1,5 @@
 {
-  "name": "luau-polyfill-number",
+  "name": "Number",
   "tree": {
     "$path": "src"
   }

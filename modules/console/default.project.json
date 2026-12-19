@@ -1,5 +1,5 @@
 {
-  "name": "luau-polyfill-console",
+  "name": "Console",
   "tree": {
     "$path": "src"
   }

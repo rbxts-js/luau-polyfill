@@ -1,5 +1,5 @@
 {
-  "name": "luau-polyfill-boolean",
+  "name": "Boolean",
   "tree": {
     "$path": "src"
   }
