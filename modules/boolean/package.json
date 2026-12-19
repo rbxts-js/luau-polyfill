@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/boolean",
-	"version": "1.2.3-ts.1",
+	"version": "1.2.5-ts.1",
 	"repository": "rbxts-js/luau-polyfill",
 	"license": "MIT",
 	"main": "src/init.lua",
