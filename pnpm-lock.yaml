@@ -10,9 +10,9 @@ importers:
 
   modules/boolean:
     dependencies:
-      '@rbxts-js/collections':
+      '@rbxts-js/number':
         specifier: workspace:^
-        version: link:../collections
+        version: link:../number
 
   modules/collections:
     dependencies:
